@@ -1,0 +1,80 @@
+mpg,cylinders,displacement,horsepower,weight,acceleration,model year,origin,car name,Cluster,Partition,Distance to assigned centroid,Cleaned row
+26.0,4,96.0,69.0,2189,18.0,72,2,renault 12 (sw),1,Held-out prediction,1.0077989803071288,78
+21.6,4,121.0,115.0,2795,15.7,78,2,saab 99gle,1,Held-out prediction,0.9585447957165008,274
+36.1,4,91.0,60.0,1800,16.4,78,3,honda civic cvcc,1,Held-out prediction,1.3021892408992783,246
+26.0,4,91.0,70.0,1955,20.5,71,1,plymouth cricket,1,Held-out prediction,1.7647782442769968,55
+27.0,4,140.0,86.0,2790,15.6,82,1,ford mustang gl,1,Held-out prediction,0.5349589688024027,387
+28.0,4,97.0,75.0,2155,16.4,76,3,toyota corolla,1,Held-out prediction,0.8128271530090809,203
+13.0,8,400.0,170.0,4746,12.0,71,1,ford country squire (sw),2,Held-out prediction,1.0229198945458897,42
+26.0,4,97.0,75.0,2265,18.2,77,3,toyota corolla liftback,1,Held-out prediction,0.9490275508234813,233
+19.0,6,225.0,95.0,3264,16.0,75,1,plymouth valiant custom,1,Held-out prediction,1.433314236879042,150
+29.0,4,68.0,49.0,1867,19.5,73,2,fiat 128,1,Held-out prediction,1.8471464144260434,116
+15.0,8,390.0,190.0,3850,8.5,70,1,amc ambassador dpl,2,Held-out prediction,1.8132513983882277,9
+19.0,6,156.0,108.0,2930,15.5,76,3,toyota mark ii,1,Held-out prediction,1.1608796523399063,208
+16.9,8,350.0,155.0,4360,14.9,79,1,buick estate wagon (sw),2,Held-out prediction,0.8116441786847107,287
+29.0,4,97.0,75.0,2171,16.0,75,3,toyota corolla,1,Held-out prediction,0.8202059887845791,165
+16.2,6,163.0,133.0,3410,15.8,78,2,peugeot 604sl,1,Held-out prediction,1.8169710343652934,275
+28.0,4,112.0,88.0,2605,19.6,82,1,chevrolet cavalier,1,Held-out prediction,1.1929115300350799,362
+20.0,6,198.0,95.0,3102,16.5,74,1,plymouth duster,1,Held-out prediction,1.1846733228710973,124
+32.4,4,108.0,75.0,2350,16.8,81,3,toyota corolla,1,Held-out prediction,0.6325147385673803,351
+27.4,4,121.0,80.0,2670,15.0,79,1,amc spirit dl,1,Held-out prediction,0.6955285183548778,294
+35.0,4,122.0,88.0,2500,15.1,80,2,triumph tr7 coupe,1,Held-out prediction,0.6578116573204791,332
+22.0,6,198.0,95.0,2833,15.5,70,1,plymouth duster,1,Held-out prediction,1.115908191866895,15
+44.0,4,97.0,52.0,2130,24.6,82,2,vw pickup,1,Held-out prediction,3.104818603751479,388
+34.1,4,91.0,68.0,1985,16.0,81,3,mazda glc 4,1,Held-out prediction,1.0624671540997155,345
+18.0,8,307.0,130.0,3504,12.0,70,1,chevrolet chevelle malibu,2,Held-out prediction,1.1418788258552828,0
+26.0,4,79.0,67.0,1963,15.5,74,2,volkswagen dasher,1,Held-out prediction,1.19031581346604,140
+26.0,4,98.0,90.0,2265,15.5,73,2,fiat 124 sport coupe,1,Held-out prediction,0.7784868744793033,113
+21.0,4,120.0,87.0,2979,19.5,72,2,peugeot 504 (sw),1,Held-out prediction,1.2315095918706123,77
+16.0,6,225.0,105.0,3439,15.5,71,1,plymouth satellite custom,1,Held-out prediction,1.6525609722521353,33
+26.0,4,97.0,46.0,1950,21.0,73,2,volkswagen super beetle,1,Held-out prediction,2.1207492315241625,101
+22.0,4,121.0,76.0,2511,18.0,72,2,volkswagen 411 (sw),1,Held-out prediction,0.7174108321082175,76
+15.0,8,350.0,145.0,4440,14.0,75,1,chevrolet bel air,2,Held-out prediction,0.6950593758240301,155
+19.4,6,232.0,90.0,3210,17.2,78,1,amc concord,1,Held-out prediction,1.4297153687296456,255
+19.2,8,267.0,125.0,3605,15.0,79,1,chevrolet malibu classic (sw),2,Held-out prediction,1.5188839932705716,289
+31.6,4,120.0,74.0,2635,18.3,81,3,mazda 626,1,Held-out prediction,0.8152780249160142,353
+13.0,8,400.0,150.0,4464,12.0,73,1,chevrolet caprice classic,2,Held-out prediction,0.7891065873423692,90
+38.0,4,91.0,67.0,1995,16.2,82,3,datsun 310 gx,1,Held-out prediction,1.0560403962323248,379
+14.0,8,302.0,140.0,4638,16.0,74,1,ford gran torino (sw),2,Held-out prediction,1.4521743763021824,137
+25.0,4,97.5,80.0,2126,17.0,72,1,dodge colt hardtop,1,Held-out prediction,0.8182383885904126,57
+13.0,8,302.0,140.0,4294,16.0,72,1,ford gran torino (sw),2,Held-out prediction,1.3234869627248367,73
+10.0,8,360.0,215.0,4615,14.0,70,1,ford f250,2,Held-out prediction,1.6434920865468088,25
+13.0,8,307.0,130.0,4098,14.0,72,1,chevrolet chevelle concours (sw),2,Held-out prediction,0.9442858814955694,72
+24.0,4,90.0,75.0,2108,15.5,74,2,fiat 128,1,Held-out prediction,0.9559249421650051,145
+36.0,4,105.0,74.0,1980,15.3,82,2,volkswagen rabbit l,1,Held-out prediction,1.0278871389870357,369
+26.0,4,97.0,78.0,2300,14.5,74,2,opel manta,1,Held-out prediction,0.9925538246964587,141
+14.0,8,351.0,148.0,4657,13.5,75,1,ford ltd,2,Held-out prediction,0.7683324493634263,157
+13.0,8,440.0,215.0,4735,11.0,73,1,chrysler new yorker brougham,2,Held-out prediction,1.9928922843181827,93
+19.0,6,250.0,100.0,3282,15.0,71,1,pontiac firebird,1,Held-out prediction,1.6942301928138237,46
+37.3,4,91.0,69.0,2130,14.7,79,2,fiat strada custom,1,Held-out prediction,1.1261333695276248,302
+21.0,4,140.0,72.0,2401,19.5,73,1,chevrolet vega,1,Held-out prediction,1.1929375576475674,108
+29.0,4,90.0,70.0,1937,14.2,76,2,vw rabbit,1,Held-out prediction,1.3497710608195856,195
+14.0,8,351.0,153.0,4154,13.5,71,1,ford galaxie 500,2,Held-out prediction,0.3069914413141113,39
+24.0,4,113.0,95.0,2278,15.5,72,3,toyota corona hardtop,1,Held-out prediction,0.7349997278188213,56
+28.0,4,140.0,90.0,2264,15.5,71,1,chevrolet vega 2300,1,Held-out prediction,0.648871473871243,30
+36.0,4,120.0,88.0,2160,14.5,82,3,nissan stanza xe,1,Held-out prediction,0.9755561919624887,374
+22.0,6,232.0,112.0,2835,14.7,82,1,ford granada l,1,Held-out prediction,1.5543218884133772,383
+16.0,6,258.0,110.0,3632,18.0,74,1,amc matador,1,Held-out prediction,2.039313718991783,132
+20.0,8,262.0,110.0,3221,13.5,75,1,chevrolet monza 2+2,2,Held-out prediction,1.856052929286357,163
+20.0,6,232.0,100.0,2914,16.0,75,1,amc gremlin,1,Held-out prediction,1.3251516315077494,167
+25.0,4,104.0,95.0,2375,17.5,70,2,saab 99e,1,Held-out prediction,0.7206186239418018,22
+25.0,4,113.0,95.0,2228,14.0,71,3,toyota corona,1,Held-out prediction,1.1205729753275488,31
+12.0,8,455.0,225.0,4951,11.0,73,1,buick electra 225 custom,2,Held-out prediction,2.3551959650495555,94
+22.5,6,232.0,90.0,3085,17.6,76,1,amc hornet,1,Held-out prediction,1.3916047008060344,192
+26.8,6,173.0,115.0,2700,12.9,79,1,oldsmobile omega brougham,1,Held-out prediction,1.7438225823209843,305
+23.0,4,120.0,88.0,2957,17.0,75,2,peugeot 504,1,Held-out prediction,0.6307671760011149,176
+21.1,4,134.0,95.0,2515,14.8,78,3,toyota celica gt liftback,1,Held-out prediction,0.7583351562543721,268
+25.0,4,116.0,81.0,2220,16.9,76,2,opel 1900,1,Held-out prediction,0.6453854673299493,181
+25.1,4,140.0,88.0,2720,15.4,78,1,ford fairmont (man),1,Held-out prediction,0.556474878528805,253
+29.0,4,90.0,70.0,1937,14.0,75,2,volkswagen rabbit,1,Held-out prediction,1.3941806167537736,173
+19.9,8,260.0,110.0,3365,15.5,78,1,oldsmobile cutlass salon brougham,2,Held-out prediction,1.9989233470927643,247
+15.0,8,429.0,198.0,4341,10.0,70,1,ford galaxie 500,2,Held-out prediction,1.6685484199848875,5
+22.0,4,140.0,72.0,2408,19.0,71,1,chevrolet vega (sw),1,Held-out prediction,1.0360416109860315,45
+13.0,8,350.0,175.0,4100,13.0,73,1,buick century 350,2,Held-out prediction,0.4203004453233593,84
+22.0,6,146.0,97.0,2815,14.5,77,3,datsun 810,1,Held-out prediction,1.1668282522108795,239
+18.0,3,70.0,90.0,2124,13.5,73,3,maxda rx3,1,Held-out prediction,1.6878908822319476,110
+17.6,6,225.0,85.0,3465,16.6,81,1,chrysler lebaron salon,1,Held-out prediction,1.5483655448532732,361
+28.0,4,98.0,80.0,2164,15.0,72,1,dodge colt (sw),1,Held-out prediction,0.9357647059140775,82
+15.0,8,350.0,145.0,4082,13.0,73,1,chevrolet monte carlo s,2,Held-out prediction,0.3841285964854974,114
+16.0,8,304.0,150.0,3433,12.0,70,1,amc rebel sst,2,Held-out prediction,0.9616270515216602,3
+27.0,4,97.0,88.0,2130,14.5,70,3,datsun pl510,1,Held-out prediction,1.0660470546210719,18

@@ -1,0 +1,7 @@
+Metric,Value
+Number of clusters,2.0
+Training silhouette score,0.5789157641331452
+Training Davies-Bouldin index,0.5769055701871775
+Training Calinski-Harabasz index,543.4254788723874
+Training inertia,569.640082178183
+Held-out silhouette score,0.6034868858146004

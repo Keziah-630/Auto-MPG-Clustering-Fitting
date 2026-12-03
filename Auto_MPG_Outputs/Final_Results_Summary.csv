@@ -1,0 +1,41 @@
+Metric,Result
+Original observations,398.0
+Cleaned observations,392.0
+Removed observations,6.0
+Mean MPG,23.445918367346938
+Median MPG,22.75
+MPG standard deviation,7.805007486571799
+MPG skewness,0.45709232306041025
+MPG excess kurtosis,-0.5159934946351457
+Potential MPG outliers,0.0
+Pearson correlation,-0.832244214831575
+Pearson p-value,6.01529605143857e-102
+Spearman correlation,-0.8755851198739869
+Regression intercept,47.200526427552106
+Regression slope,-0.007903610385225605
+Training n,313.0
+Test n,79.0
+Training R2,0.6981745885310532
+Test R2,0.6533466675646016
+Test MAE,3.4641211922147592
+Test RMSE,4.206350944648542
+Baseline RMSE,7.184726327203216
+RMSE reduction (%),41.454263487779365
+Conventional slope CI lower,-0.008483416363507358
+Conventional slope CI upper,-0.007323804406943851
+HC3 slope CI lower,-0.008426566241469324
+HC3 slope CI upper,-0.0073806545289818925
+Training CV mean RMSE,4.3645712989437015
+Training CV RMSE SD,0.6003113704713035
+Nominal 95% prediction interval test coverage (%),97.46835443037975
+Selected K,2.0
+Training silhouette,0.5789157641331452
+Training DB index,0.5769055701871775
+Training CH index,543.4254788723874
+Training inertia,569.640082178183
+Held-out silhouette,0.6034868858146004
+Training PCA combined variance (%),95.27297170276026
+Feature sensitivity ARI,0.9334885852955244
+Reduced-feature silhouette,0.536749770613271
+Mean test residual,-1.0963236839251969
+Test residual Shapiro-Wilk p-value,0.007573760941888873

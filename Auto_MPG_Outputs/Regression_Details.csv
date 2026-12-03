@@ -1,0 +1,13 @@
+Statistic,Value
+Intercept,47.200526427552106
+Slope,-0.007903610385225605
+Pearson correlation,-0.832244214831575
+Pearson p-value,6.01529605143857e-102
+Spearman correlation,-0.8755851198739869
+Spearman p-value,2.662377938025222e-125
+Slope 95% CI lower,-0.008483416363507358
+Slope 95% CI upper,-0.007323804406943851
+Slope p-value,6.83373378453592e-83
+Baseline test MAE,5.880956039956324
+Baseline test RMSE,7.184726327203216
+MPG change per additional 1000 lb,-7.903610385225605

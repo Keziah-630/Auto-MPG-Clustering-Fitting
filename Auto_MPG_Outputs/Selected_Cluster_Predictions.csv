@@ -1,0 +1,6 @@
+Prediction,mpg,cylinders,displacement,horsepower,weight,acceleration,model year,origin,car name,Cluster,Partition,Distance to assigned centroid,Cleaned row
+P1,36.1,4,91.0,60.0,1800,16.4,78,3,honda civic cvcc,1,Held-out prediction,1.3021892408992783,246
+P2,25.0,4,104.0,95.0,2375,17.5,70,2,saab 99e,1,Held-out prediction,0.7206186239418018,22
+P3,16.0,6,258.0,110.0,3632,18.0,74,1,amc matador,1,Held-out prediction,2.039313718991783,132
+P4,13.0,8,302.0,140.0,4294,16.0,72,1,ford gran torino (sw),2,Held-out prediction,1.3234869627248367,73
+P5,12.0,8,455.0,225.0,4951,11.0,73,1,buick electra 225 custom,2,Held-out prediction,2.3551959650495555,94

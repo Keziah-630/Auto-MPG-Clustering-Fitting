@@ -1,0 +1,94 @@
+AUTO MPG - RUBRIC ALIGNED RESULTS
+
+                                           Metric        Result
+                            Original observations  3.980000e+02
+                             Cleaned observations  3.920000e+02
+                             Removed observations  6.000000e+00
+                                         Mean MPG  2.344592e+01
+                                       Median MPG  2.275000e+01
+                           MPG standard deviation  7.805007e+00
+                                     MPG skewness  4.570923e-01
+                              MPG excess kurtosis -5.159935e-01
+                           Potential MPG outliers  0.000000e+00
+                              Pearson correlation -8.322442e-01
+                                  Pearson p-value 6.015296e-102
+                             Spearman correlation -8.755851e-01
+                             Regression intercept  4.720053e+01
+                                 Regression slope -7.903610e-03
+                                       Training n  3.130000e+02
+                                           Test n  7.900000e+01
+                                      Training R2  6.981746e-01
+                                          Test R2  6.533467e-01
+                                         Test MAE  3.464121e+00
+                                        Test RMSE  4.206351e+00
+                                    Baseline RMSE  7.184726e+00
+                               RMSE reduction (%)  4.145426e+01
+                      Conventional slope CI lower -8.483416e-03
+                      Conventional slope CI upper -7.323804e-03
+                               HC3 slope CI lower -8.426566e-03
+                               HC3 slope CI upper -7.380655e-03
+                            Training CV mean RMSE  4.364571e+00
+                              Training CV RMSE SD  6.003114e-01
+Nominal 95% prediction interval test coverage (%)  9.746835e+01
+                                       Selected K  2.000000e+00
+                              Training silhouette  5.789158e-01
+                                Training DB index  5.769056e-01
+                                Training CH index  5.434255e+02
+                                 Training inertia  5.696401e+02
+                              Held-out silhouette  6.034869e-01
+               Training PCA combined variance (%)  9.527297e+01
+                          Feature sensitivity ARI  9.334886e-01
+                       Reduced-feature silhouette  5.367498e-01
+                               Mean test residual -1.096324e+00
+               Test residual Shapiro-Wilk p-value  7.573761e-03
+
+ORIGIN COMPARISON
+ origin  size   mean  std Origin    SE  CI95 half-width
+      1   245 20.033 6.44    USA 0.411            0.810
+      2    68 27.603 6.58 Europe 0.798            1.593
+      3    79 30.451 6.09  Japan 0.685            1.364
+
+TRAINING CLUSTER PROFILES
+         Training count  Training percentage  cylinders  displacement  horsepower    weight  acceleration     mpg  model year  Held-out count  Training MPG SD
+Cluster                                                                                                                                                       
+1                   231               73.802      4.597       142.758      85.182  2590.775        16.511  26.682      76.961              58            6.841
+2                    82               26.198      7.976       344.146     159.280  4099.854        12.820  14.915      74.085              21            2.737
+
+ALL ASSIGNED CLUSTER PROFILES (TRAIN + HELD-OUT)
+         Total assigned count  cylinders  displacement  horsepower    weight  acceleration     mpg  model year
+Cluster                                                                                                       
+1                         289      4.578       140.839      85.024  2572.221        16.493  26.491      76.723
+2                         103      7.981       344.728     159.029  4114.961        12.870  14.903      73.893
+
+BACK-SCALED TRAINING CENTROIDS
+         cylinders  displacement  horsepower    weight  acceleration
+Cluster                                                             
+1            4.597       142.758      85.182  2590.775        16.511
+2            7.976       344.146     159.280  4099.854        12.820
+
+HELD-OUT VEHICLE EXAMPLES (P1-P5)
+Prediction                 car name  cylinders  displacement  horsepower  weight  acceleration  Cluster
+        P1         honda civic cvcc          4          91.0        60.0    1800          16.4        1
+        P2                 saab 99e          4         104.0        95.0    2375          17.5        1
+        P3              amc matador          6         258.0       110.0    3632          18.0        1
+        P4    ford gran torino (sw)          8         302.0       140.0    4294          16.0        2
+        P5 buick electra 225 custom          8         455.0       225.0    4951          11.0        2
+
+MPG PREDICTIONS (R1-R5)
+Prediction  Weight (lb)  Predicted MPG  Mean CI lower (HC3)  Mean CI upper (HC3)  Prediction interval lower  Prediction interval upper
+        R1       2000.0         31.393               30.546               32.240                     22.746                     40.040
+        R2       2500.0         27.442               26.803               28.080                     18.809                     36.074
+        R3       3000.0         23.490               23.005               23.975                     14.862                     32.118
+        R4       3500.0         19.538               19.091               19.985                     10.905                     28.171
+        R5       4000.0         15.586               15.038               16.134                      6.938                     24.234
+
+INTERPRETATION NOTES
+Both models use the same 80:20 split; scalers, K selection and K-means are fitted only on training vehicles.
+Training metrics and all assigned cluster profiles are distinct; held-out predictions are not ground-truth classes.
+MPG is excluded from clustering. The back-scaled plot shows two of the five model features.
+PCA is supplementary and uses training data only. ARI compares assignments, not accuracy.
+HC3 mean-response intervals are heteroscedasticity-robust but remain conditional on a linear mean model.
+Conventional OLS individual prediction intervals assume constant error variance and approximately normal errors;
+test residual patterns suggest these assumptions may not hold. Observed coverage is sample-specific.
+Origin comparisons and weight regression are associations, not causal effects.
+Historical data, missing-value deletion and correlated inputs limit generalisability.

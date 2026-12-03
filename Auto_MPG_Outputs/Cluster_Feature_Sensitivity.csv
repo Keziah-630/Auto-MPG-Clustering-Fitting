@@ -1,0 +1,4 @@
+Metric,Value
+Full-feature training silhouette,0.5789157641331452
+Reduced-feature training silhouette,0.536749770613271
+Adjusted Rand index,0.9334885852955244
